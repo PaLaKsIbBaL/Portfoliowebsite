@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palak | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+    <h1 class="logo">Palak Sibbal</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<svg class="sakura-svg" viewBox="0 0 400 200">
+  <path d="M10 150 C100 50, 200 50, 380 10" 
+        stroke="#7a3b4a" stroke-width="4" fill="none"/>
+  
+  <circle cx="120" cy="90" r="6" fill="#f7a8c8"/>
+  <circle cx="160" cy="70" r="6" fill="#f7a8c8"/>
+  <circle cx="200" cy="60" r="6" fill="#f7a8c8"/>
+  <circle cx="240" cy="80" r="6" fill="#f7a8c8"/>
+  <circle cx="280" cy="50" r="6" fill="#f7a8c8"/>
+</svg>
+
+
+
+
+<section class="hero">
+    <!-- Background Mount Fuji -->
+    <div class="fuji"></div>
+
+    <!-- Sakura branch top-left -->
+    <div class="sakura-branch"></div>
+
+    <!-- Falling petals -->
+    <div class="petal p1"></div>
+    <div class="petal p2"></div>
+    <div class="petal p3"></div>
+    <div class="petal p4"></div>
+    <div class="petal p5"></div>
+
+    <!-- Snow -->
+    <div class="snow s1"></div>
+    <div class="snow s2"></div>
+    <div class="snow s3"></div>
+    <div class="snow s4"></div>
+    <div class="snow s5"></div>
+
+    <!-- Glass card text -->
+    <div class="hero-text-card">
+        <h2>Hi, I'm <span class="highlight">Palak Sibbal</span></h2>
+        <p class="typing">Tech Enthusiast| Creating  new ideas </p>
+        <p class="typing">BTech CS-AI 2nd year Banasthali Vidyapeeth </p>
+        <p class="typing"></p>
+        <button onclick="downloadResume()" class="btn">Download Resume</button>
+
+<script>
+function downloadResume() {
+  window.open("resume.pdf.pdf", "_blank");
+}
+</script>
+
+    </div>
+</section>
+
+
+
+<footer>
+    <!-- Bottom sakura decoration -->
+<div class="sakura-bottom">
+    <span></span><span></span><span></span>
+</div>
+
+    <p>© 2025 Palak Sibbal </p>
+</footer>
+
+<section id="about" class="section fade-in">
+    <h2>About Me</h2>
+    <p>
+        I’m a Computer Science student -Artificial intelligence passionate about web development,data structures and algorithms,ai and ml.
+        I love turning ideas into elegant, responsive, and user-friendly websites. I love learning about new things and technologies. i also have knowledge about database management system.
+    </p>
+</section>
+
+<section id="skills" class="section fade-in">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        
+        <div class="skill">C++</div>
+        <div class="skill">SQL</div>
+    
+        <div class="skill">C</div>
+        <div class="skill">Python</div>
+    </div>
+</section>
+
+<section id="projects" class="section fade-in">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Elegant and responsive portfolio using HTML, CSS & JS</p>
+        </div>
+        <div class="project-card">
+            <h3>SafeRoute</h3>
+            <p>A path that minimizes risk by prioritizing shorter distance, lower traffic, better visibility, and safer travel conditions.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section contact">
+    <h2>Contact Me</h2>
+   
+
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+     <div class="contact-links">
+    <p>
+       <a href="mailto:palaksibbal30@gmail.com">palaksibbal30@gmail.com</a>
+    </p>
+    <p>
+       <a href="https://www.linkedin.com/in/palak-sibbal-326b1732b/" target="_blank">
+        LinkedIn Profile
+      </a>
+    </p>
+  </div>
+</section>
+</section>
+
+<footer>
+    <p>© 2025 Palak  Sibbal|</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

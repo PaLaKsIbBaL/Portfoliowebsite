@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* ===== GLOBAL ===== */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Poppins', sans-serif; }
+body { background: linear-gradient(180deg, #fff5f8, #fceff3, #f9f9ff); color:#3b2b30; overflow-x:hidden; }
+
+/* ===== HEADER ===== */
+header {
+    background: rgba(255,255,255,0.75); backdrop-filter:blur(12px);
+    padding:15px 40px; display:flex; justify-content:space-between; align-items:center;
+    position:sticky; top:0; z-index:50;
+}
+nav a { margin-left:20px; text-decoration:none; color:#4a2c35; }
+nav a:hover { color:#d16c8a; }
+
+/* ===== HERO ===== */
+.hero {
+    min-height:95vh;
+    background: linear-gradient(135deg,#f8cdda,#f5a3c7);
+    display:flex; justify-content:center; align-items:center; text-align:center;
+    position:relative; overflow:hidden; padding:20px;
+}
+
+/* ===== GLASS CARD ===== */
+.hero-text-card {
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding:40px 50px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    z-index:3;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.hero-text-card h2 { font-size:3rem; }
+.hero-text-card .highlight {
+    position:relative; color:#3b1f2b;
+}
+.hero-text-card .highlight::after {
+    content:""; position:absolute; bottom:-6px; left:0; width:100%; height:4px;
+    background: rgba(255,255,255,0.8); border-radius:6px;
+}
+
+.hero-text-card .subtitle {
+    margin-top:8px; font-style:italic; opacity:0.8; font-size:0.95rem;
+}
+
+.hero-text-card button {
+    margin-top:20px; padding:12px 36px; border:none; border-radius:30px;
+    background:black; color:white; cursor:pointer; font-size:1rem;
+    transition:0.3s ease;
+}
+.hero-text-card button:hover { transform:translateY(-2px); box-shadow:0 5px 15px rgba(209,108,138,0.4); }
+
+/* ===== MOUNT FUJI ===== */
+.fuji {
+    position:absolute; bottom:0; left:50%; transform:translateX(-50%);
+    width:400px; height:150px; background:#f2e1f0; clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    opacity:0.3; z-index:1;
+}
+
+/* ===== SAKURA BRANCH ===== */
+.sakura-branch {
+    position: absolute;
+    top: 10px; left: -50px;
+    width: 200px; height: 150px;
+    background: url('sakura-branch.png') no-repeat;
+    background-size: contain;
+    opacity: 0.6; z-index: 2;
+}
+/* Sakura SVG Branch */
+.sakura-svg {
+    position: absolute;
+    top: 0;
+    left: -40px;
+    width: 300px;
+    opacity: 0.6;
+    z-index: 2;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+    background: linear-gradient(180deg, #fff7fb, #fdeef3);
+}
+
+/* Form container */
+.contact-form {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Inputs & textarea */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #e5b7c6;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(6px);
+    outline: none;
+}
+
+/* Focus effect (Japanese calm style) */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #d16c8a;
+    box-shadow: 0 0 0 2px rgba(209,108,138,0.2);
+}
+
+/* Button */
+.contact-form button {
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: #f5a3c7;
+    color: #4a2c35;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(209,108,138,0.4);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .contact-form {
+        padding: 0 15px;
+    }
+}
+
+/* ===== FALLING PETALS ===== */
+.petal {
+    position:absolute; width:22px; height:22px;
+    background: radial-gradient(circle at top left,#ffd6e5,#f7a8c8);
+    border-radius:70% 30% 70% 30%; opacity:0.85;
+    animation: sakura-fall linear infinite; z-index:2;
+}
+.p1{ left:10%; animation-duration:12s; }
+.p2{ left:30%; animation-duration:14s; animation-delay:2s; }
+.p3{ left:50%; animation-duration:16s; animation-delay:4s; }
+.p4{ left:70%; animation-duration:13s; animation-delay:1s; }
+.p5{ left:90%; animation-duration:15s; animation-delay:3s; }
+
+@keyframes sakura-fall {
+    from { top:-10%; transform: rotate(0deg); }
+    to { top:110%; transform: rotate(360deg); }
+}
+
+/* ===== SNOW ===== */
+.snow {
+    position:absolute; width:6px; height:6px; background:white; border-radius:50%; opacity:0.6;
+    animation: snow-fall linear infinite; z-index:2;
+}
+.s1{ left:15%; animation-duration:10s; }
+.s2{ left:35%; animation-duration:12s; animation-delay:2s; }
+.s3{ left:55%; animation-duration:14s; animation-delay:4s; }
+.s4{ left:75%; animation-duration:11s; animation-delay:1s; }
+.s5{ left:90%; animation-duration:13s; animation-delay:3s; }
+
+@keyframes snow-fall { from{top:-10%} to{top:110%} }
+
+/* ===== SECTIONS ===== */
+.section { padding:90px 20px; text-align:center; background: linear-gradient(180deg,#fff,#fdeef3); }
+.section h2 { font-size:2.2rem; margin-bottom:20px; color:#5a2d3c; }
+
+/* ===== GLASS CARDS ===== */
+.skills, .projects { display:flex; justify-content:center; gap:25px; flex-wrap:wrap; }
+.skill, .project-card {
+    background: rgba(255,255,255,0.65); backdrop-filter: blur(12px);
+    border-radius:20px; padding:20px 30px; box-shadow:0 10px 25px rgba(0,0,0,0.08); transition:0.3s ease;
+}
+.skill:hover, .project-card:hover { transform:translateY(-10px); }
+
+/* ===== BOTTOM SAKURA ===== */
+.sakura-bottom { display:flex; justify-content:center; gap:40px; padding:60px 0;
+    background: linear-gradient(180deg,#fdeef3,#fceff3); }
+.sakura-bottom span { width:25px; height:25px;
+    background: radial-gradient(circle at top left,#ffd6e5,#f7a8c8); border-radius:70% 30% 70% 30%;
+    animation: float 4s ease-in-out infinite; }
+.sakura-bottom span:nth-child(2){ animation-delay:1s; }
+.sakura-bottom span:nth-child(3){ animation-delay:2s; }
+
+@keyframes float {0%{transform:translateY(0);}50%{transform:translateY(-15px);}100%{transform:translateY(0);}}
+
+/* ===== FOOTER ===== */
+footer { padding:20px; text-align:center; background:#fde6ee; color:#5a2d3c; }
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn { 0%{opacity:0; transform:translateY(20px);} 100%{opacity:1; transform:translateY(0);} }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:768px){ .hero-text-card h2{ font-size:2rem; } }
+html, body {
+  height: 100%;
+}
+
+.hero {
+  min-height: 100vh !important;
+  width: 100%;
+
+  background-image: url("sakura-branch.png.png");
+  background-size: cover !important;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
